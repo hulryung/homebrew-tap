@@ -1,6 +1,6 @@
 cask "markdown-prism" do
-  version "0.7.11"
-  sha256 "86e7d59c3cd006ce42337b705dfaf1408821d0df4102dbe174685015f11f3383"
+  version "0.7.12"
+  sha256 "71490d6b6fa01874531e574b0534ee0e9d0a45f00b278a88eb50a203c3f0d8ac"
 
   url "https://github.com/hulryung/markdown-prism/releases/download/v#{version}/MarkdownPrism-#{version}.dmg"
   name "Markdown Prism"
