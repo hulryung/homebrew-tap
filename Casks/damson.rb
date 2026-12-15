@@ -1,6 +1,6 @@
 cask "damson" do
-  version "0.13.0"
-  sha256 "7c409d5a2983b9e3f2b933c1a1bc306bfacf57d844362e135a36bc7e62d1759b"
+  version "0.13.1"
+  sha256 "269a504855d318e20c9e48087f215b0a55b048a0c335e593969d6dac658308a1"
 
   url "https://github.com/hulryung/damson/releases/download/v#{version}/Damson-#{version}.dmg"
   name "Damson"
