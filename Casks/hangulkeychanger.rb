@@ -1,6 +1,6 @@
 cask "hangulkeychanger" do
-  version "2.6.0"
-  sha256 "26e7b5f2d15fcf5dc0d03f0dd5876e5886388d3aa42fce73be791d4b96cd0bce"
+  version "2.6.1"
+  sha256 "844d220f30dc04dfe4bce59996990e690d09e5740010a0ba4ccdaccc4ed8f1c6"
 
   url "https://github.com/hulryung/HangulKeyChanger/releases/download/v#{version}/HanTtak-#{version}.dmg"
   name "HanTtak"
